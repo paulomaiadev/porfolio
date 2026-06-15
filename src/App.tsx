@@ -16,14 +16,6 @@ export default function App() {
           <p className="text-lg text-slate-400 leading-relaxed mb-6">
             Desenvolvedor Full Stack especializado em arquiteturas robustas com <span className="text-brand-accent font-semibold">NestJS</span> e processamento de dados com <span className="text-brand-python font-semibold">Python</span>. Construindo soluções escaláveis de ponta a ponta.
           </p>
-          <div className="flex gap-4">
-            <a href="https://github.com/" target="_blank" className="flex items-center gap-2 text-sm bg-brand-card hover:bg-slate-700 transition px-4 py-2 rounded-lg border border-slate-700">
-              <Github size={18} /> GitHub <ArrowUpRight size={14} className="text-slate-500" />
-            </a>
-            <a href="https://linkedin.com/" target="_blank" className="flex items-center gap-2 text-sm bg-brand-card hover:bg-slate-700 transition px-4 py-2 rounded-lg border border-slate-700">
-              <Linkedin size={18} /> LinkedIn <ArrowUpRight size={14} className="text-slate-500" />
-            </a>
-          </div>
         </div>
       </header>
 
