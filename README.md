@@ -1,73 +1,26 @@
-# React + TypeScript + Vite
+# 🚀 Portfólio Técnico: Full Stack & Data Engineering
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Repositório desenvolvido como vitrine técnica para o processo seletivo de **Estágio na Serasa Experian**. O objetivo deste projeto é demonstrar de forma prática conhecimentos em arquitetura de microsserviços, desenvolvimento web moderno e engenharia de dados.
 
-Currently, two official plugins are available:
+## 🛠️ Tecnologias Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Front-End:** React, TypeScript, Tailwind CSS, Vite
+- **Conceitos de Back-End Demonstrados:** NestJS, Node.js, APIs RESTful
+- **Conceitos de Engenharia de Dados:** Python, FastAPI, Pipelines de Dados
+- **Banco de Dados:** PostgreSQL, Prisma ORM
 
-## React Compiler
+## 📐 Arquitetura do Projeto em Destaque
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O portfólio destaca o design de um **Ecossistema Datatech**, simulando cenários reais de processamento de dados volumosos (essencial para o contexto da Serasa):
 
-## Expanding the ESLint configuration
+1. **Vite + React:** Interface SPA rápida, responsiva e tipada para o usuário.
+2. **NestJS API:** Camada de backend robusta responsável pela autenticação, regras de negócio e escrita no banco de dados.
+3. **Python Analytics:** Microsserviço assíncrono especializado que consome dados da API principal para rodar processamentos pesados e análises estatísticas.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 💻 Como Rodar o Projeto Localmente
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/SEU_USUARIO/portfolio-fullstack.git](https://github.com/SEU_USUARIO/portfolio-fullstack.git)
